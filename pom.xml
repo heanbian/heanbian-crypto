@@ -6,7 +6,7 @@
 
   <groupId>com.heanbian</groupId>
   <artifactId>heanbian-crypto</artifactId>
-  <version>2026.4.2</version>
+  <version>2026.4.3</version>
   <packaging>jar</packaging>
 
   <name>heanbian-crypto</name>
@@ -61,7 +61,7 @@
 
     <java.version>25</java.version>
 
-    <bcprov-jdk18on.version>1.84</bcprov-jdk18on.version>
+    <bcprov-jdk18on.version>1.85</bcprov-jdk18on.version>
 
     <maven.compiler.plugin.version>3.15.0</maven.compiler.plugin.version>
     <maven.source.plugin.version>3.4.0</maven.source.plugin.version>
